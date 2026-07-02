@@ -1,9 +1,7 @@
 # Hi, I'm Leslie 👋
 
-**2x founder · builder · angel + advisor · NYC**
+**compulsive builder · operator · startup advisor · angel investor**
 
-Finance → 2x founder (women's health) → someone who can't *not* ship. I build things for problems I actually have — or just because they'd be delightful. Increasingly as a *non-engineer* with an AI sidekick.
+I did the startup rollercoaster twice: raised ~$10M, took one company from 0 → $2M in sales in six months, had a lot of fun, suffered even more, and learned a few things.
 
-**Recent builds:** [Fabled](https://join-fabled.vercel.app/) (whimsical AI book club · [code](https://github.com/leslie-lauren/fabled)) · [Unhinged](https://getunhinged.ai) (AI matchmaker) · more at [lesliebusick.com](https://lesliebusick.com)
-
-[Website](https://lesliebusick.com) · [LinkedIn](https://www.linkedin.com/in/lesliebusick/) · [X](https://x.com/leslie_the_3rd)
+I love building things. Usually for a problem, sometimes just because they'd be delightful.
